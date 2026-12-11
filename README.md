@@ -1,2 +1,3 @@
-# claimcheck-genlayer
-ClaimCheck — evidence-based claim adjudication in an Intelligent Contract
+# ClaimCheck — evidence-based claim adjudication in an Intelligent Contract
+
+ClaimCheck is a small original Intelligent Contract. A user submits a plain-language claim and one HTTPS evidence URL. Validators fetch the evidence page, treat both the claim and the page strictly as untrusted data, and use an LLM to classify the claim as SUPPORTED, UNSUPPORTED, or UNCLEAR. The latest verdict, claim, evidence URL, and check count are stored on-chain and readable via the latest() method. It is a simple claim-verification pattern for research, moderation, and evidence-based escrow without a centralized oracle. The contract holds no funds and issues no transfer instructions.
